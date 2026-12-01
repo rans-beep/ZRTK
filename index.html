@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="ZRTK — short video social platform">
+  <title>ZRTK — For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="ZRTK home">ZRTK<span>.</span></a>
+      <div class="feed-tabs"><button class="tab">Following</button><button class="tab active">For You</button></div>
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+    </header>
+    <main id="feed" class="feed" aria-label="Video feed"></main>
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-nav="home"><span>⌂</span><small>Home</small></button>
+      <button class="nav-item" data-nav="search"><span>⌕</span><small>Search</small></button>
+      <button class="create-btn" id="createBtn" aria-label="Create post">＋</button>
+      <button class="nav-item" data-nav="inbox"><span>♡</span><small>Inbox</small></button>
+      <button class="nav-item" data-nav="profile"><span>◉</span><small>Profile</small></button>
+    </nav>
+  </div>
+  <dialog id="commentsDialog" class="modal">
+    <div class="modal-head"><strong>Comments</strong><button class="close" data-close="commentsDialog">✕</button></div>
+    <div id="commentsList" class="comments-list"></div>
+    <form id="commentForm" class="comment-form"><input id="commentInput" maxlength="240" placeholder="Add a comment..." autocomplete="off"><button type="submit">Send</button></form>
+  </dialog>
+  <dialog id="createDialog" class="modal">
+    <div class="modal-head"><strong>Create a post</strong><button class="close" data-close="createDialog">✕</button></div>
+    <form id="postForm" class="post-form">
+      <label>Video URL (MP4)<input id="videoUrl" type="url" placeholder="https://example.com/video.mp4"></label>
+      <label>Caption<textarea id="captionInput" maxlength="300" placeholder="Write a caption..."></textarea></label>
+      <label>Username<input id="usernameInput" maxlength="24" placeholder="@yourname"></label>
+      <button class="primary" type="submit">Publish video</button>
+      <p class="hint">Video URLs need to be publicly accessible and direct MP4 links. This demo stores posts on this browser only.</p>
+    </form>
+  </dialog>
+  <dialog id="profileDialog" class="modal">
+    <div class="modal-head"><strong>Your profile</strong><button class="close" data-close="profileDialog">✕</button></div>
+    <div class="profile-view"><div class="avatar big">Z</div><h2 id="profileName">@zrtk_user</h2><p class="bio">Welcome to my ZRTK profile.</p><div class="stats"><div><b id="profilePosts">0</b><small>Posts</small></div><div><b id="profileFollowers">0</b><small>Followers</small></div><div><b id="profileLikes">0</b><small>Likes</small></div></div><button id="editProfile" class="primary">Edit username</button></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
