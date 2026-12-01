@@ -32,11 +32,17 @@
   <dialog id="createDialog" class="modal">
     <div class="modal-head"><strong>Create a post</strong><button class="close" data-close="createDialog">✕</button></div>
     <form id="postForm" class="post-form">
-      <label>Video URL (MP4)<input id="videoUrl" type="url" placeholder="https://example.com/video.mp4"></label>
+      <div id="dropZone" class="drop-zone">
+        <div class="drop-icon">＋</div><strong>Pilih video dari galeri</strong><p>Tap untuk memilih file, atau drag video ke sini</p>
+        <button type="button" id="chooseVideo" class="choose-btn">Buka Galeri HP</button>
+        <input id="videoFile" type="file" accept="video/*" hidden>
+      </div>
+      <video id="uploadPreview" class="upload-preview" controls playsinline hidden></video>
+      <label>Atau tempel URL video MP4<input id="videoUrl" type="url" placeholder="https://example.com/video.mp4"></label>
       <label>Caption<textarea id="captionInput" maxlength="300" placeholder="Write a caption..."></textarea></label>
       <label>Username<input id="usernameInput" maxlength="24" placeholder="@yourname"></label>
       <button class="primary" type="submit">Publish video</button>
-      <p class="hint">Video URLs need to be publicly accessible and direct MP4 links. This demo stores posts on this browser only.</p>
+      <p class="hint">Video yang dipilih disimpan di browser ini. Untuk dibagikan dan muncul di perangkat pengguna lain, ZRTK membutuhkan penyimpanan server/backend.</p>
     </form>
   </dialog>
   <dialog id="profileDialog" class="modal">
