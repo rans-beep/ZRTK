@@ -2,3 +2,5 @@
 @media(min-width:600px){body{background:#202024}.app{box-shadow:0 0 40px #0008}}
 
 .drop-zone{border:1.5px dashed #7542a0;border-radius:16px;padding:22px 12px;text-align:center;background:#1b1422;display:grid;justify-items:center;gap:7px;transition:.2s}.drop-zone.dragover{background:#30203e;border-color:#c084fc;transform:scale(1.01)}.drop-icon{width:48px;height:48px;border-radius:14px;background:#342342;color:#d8b4fe;font-size:32px;display:grid;place-items:center}.drop-zone strong{font-size:15px}.drop-zone p{margin:0;color:#aaa;font-size:12px}.choose-btn{background:#29232f;border:1px solid #5b3d75;color:#eee;border-radius:10px;padding:10px 14px;font-weight:700;margin-top:5px}.upload-preview{width:100%;max-height:240px;border-radius:12px;background:#050505;object-fit:contain}
+
+.file-input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none;left:-9999px}

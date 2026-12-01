@@ -35,7 +35,7 @@
       <div id="dropZone" class="drop-zone">
         <div class="drop-icon">＋</div><strong>Pilih video dari galeri</strong><p>Tap untuk memilih file, atau drag video ke sini</p>
         <button type="button" id="chooseVideo" class="choose-btn">Buka Galeri HP</button>
-        <input id="videoFile" type="file" accept="video/*" hidden>
+        <input id="videoFile" class="file-input" type="file" accept="video/*,.mp4,.mov,.m4v,.webm,.3gp" aria-label="Choose video from phone gallery">
       </div>
       <video id="uploadPreview" class="upload-preview" controls playsinline hidden></video>
       <label>Atau tempel URL video MP4<input id="videoUrl" type="url" placeholder="https://example.com/video.mp4"></label>
